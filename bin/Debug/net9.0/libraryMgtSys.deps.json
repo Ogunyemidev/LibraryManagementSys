@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "libraryMgtSys/1.0.0": {
+        "runtime": {
+          "libraryMgtSys.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "libraryMgtSys/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
